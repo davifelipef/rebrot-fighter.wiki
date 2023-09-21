@@ -2,6 +2,8 @@
 
 Os cenários do jogo baseiam-se em sua maior parte em locais fictícios, mas também em alguns locais reais. O seu estilo é pixel-art, e eles foram gerados pela IA de criação de imagens [Leonardo.AI](https://leonardo.ai/) através de prompts de texto.
 
+No momento o jogo conta com 10 cenários.
+
 ## Lista de cenários
 
 Essa é a lista atualizada de cenários disponíveis no jogo:
