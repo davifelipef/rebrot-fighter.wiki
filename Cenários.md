@@ -1,21 +1,55 @@
 # Cenários
 
-Os cenários do jogo baseiam-se em locais fictícios assim como locais baseados em locais reais, no estilo pixel-art, gerados pela IA de criação de imagens por prompt [Leonardo.AI](https://leonardo.ai/).
+Os cenários do jogo baseiam-se em sua maior parte em locais fictícios, mas também em alguns locais reais. O seu estilo é pixel-art, e eles foram gerados pela IA de criação de imagens [Leonardo.AI](https://leonardo.ai/) através de prompts de texto.
 
 Essa é a lista atualizada de cenários disponíveis no jogo:
 
-* REBROTown
-* REBR City
-* Ruínas da Anarquia
-* Nersogrado
-* Phophocaland
-* Floresta Sombria
-* Mossoró, Vila Oculta
-* Iscola di Amor
-* Academia Max
+## REBROTown
+
+![REBROTown](https://lh3.googleusercontent.com/pw/AIL4fc_wyAPIxyCwloX9BdGNCSWXb499Ns6QcqjIOCmcSaYrS6VoIm9Fe7n7JAuUhAcKT0ZVI9aGvEqqb2731xa-MbecZ2Fxa1TF_4rgQ_StPirM2zAk_kVI8eck39QKORzwNoejbJko77a5_PkKzhyRJ4JtsES62PwrqYJOsAZgxAt0Y8U9CACxwCA5dYjb06cpna5iP4pRuyqw6F2BKC8_zgXUFqpSd5WxGXuY9iwhgNPjR4sDsbZ4d1b1-5eUZaXWYvMqLWXn55z82spfNEJRy5Nbj6ouRixfc194JjakVISFxUnyoF9ZIKJ0JPPUW-ik2bwrFsIFOMwRmQMjemecmJ8H3j-xqQisxXDRTQHy4FI_7p1XvY5RQ0BDzNi_BxlVHeR5B0cfukogle2x6aNF-3qu3_wiMpffGBMhxZRtYqOOiVNvkxc6sEUGrLxXPJSwuTIi-8gm5JKa_6wV05KDi98d6zSasSL2sYFVeZtK2BgZin-5CZkM2_xcVPMBgZrntv9sUAVjENtwd9secQdNRZN63CZRUij6GwqIJcPEha-u2XvuFFYVMVmMyl_7IU2V2Wh62LhOo3V1FIAuQF8fwgI9KQz1XvZA2_Fz76yCkQWubGycy0xf2_0TuoNiZOuUhW2hGa821TzhJhwUVAiVVoLYFFH_Y4HyrtRy8kEUO4xip9rO6J4rESHBewNLhzw8kUao-_Dm_PAogGfoPBeML38eGxT0Evip8R_czux2VFAxRajL6bamYDcblSUbxqZSh00ESpNiMrUdzkhuaP8wB_RO8exsWHWv0iBFA5Oe-FLQq_7X9M9nK1PXYe-drGhbmrrXX2RGn5op-ibIFx_CaP4EmYK_Gn-bSBgqpaCH7e9kDZiZwMubXgOuy38B6dOPtLoFXIXwUR5xvFxMKFgf0Zs=w1024-h576-s-no?authuser=0)
+
+Uma pacata cidade escondida no interior mais profundo da Floresta Sombria, inacessível a qualquer um que não conheça o caminho para ela. Lutas só são permitidas fora da cidade.
+
+## REBR City
+
+![REBR City](https://lh3.googleusercontent.com/pw/AIL4fc_r13BpEUZToqiuodEKJYesQaXVpYH3lDivZ_Z1Zxtf-Ae20cGHl-bbpO4aVnrGQ4yvvvDG25pKAdj49Lhg0m1zGOVhLlwLuR6ErXmKMCvZKufwMzZ8SEEfz_8mFjEzNbYljPAOT6HFtT7VU-jWvxIpN8tM7IC6407IhUx8IcFi7eS3LuJ5MWx7nnXG_U-2DmpAkAOVM7PSbqgQz6SMlTRsTiKRFa-Jk6lPcuDonvfUQbCUGGTB4EffTIBFkfBgVD3g9pZ7euR2eEBIvmmRcl7incKuv_JgnbGJO6cWU4s35XXbmVoo07aBlLzqDQsm2XVF-3myPbLgeB_PbTfsf0KSTTPr7CKePjQ2QThhKsAi2lDFMx2vuFhHiFgCfp4KxGl1yDa9U6_aOKx28vR3zJTpoLzY5P4y13277pqAf-6aO6lRnBcUAo6QtvwThYwiZjHdMhBOZWlyUyRm5QSEaDwNjT3ylVcD7EdEzZkzN_3pbKWAaw2RY3J53oDVsfLtyQwBq-2qkd2dIblppvfNkp1eFdUV92k3xklIE_9hWDPuuCkEgZjJYKIbHpr3LY0jVExoVepHQJCmxttdgR2hu8ECAtaYyXD7597E3JKqv9c8pUI05TpwvaH9RBdjW_POlez3SBs7Uw6MM8PV4oYNZ6ub5EHE-59SxRWz6muoB0cNa3QvIa70sELOC2rKZjLHjdwSZvJWqa4Gd8u8n9Vh4ivmrqJiAsJZ9yVGBmkkH59OCErB-ik8Yc5QxTvLBOcrr7q-19m8Rw1TWcG8WefaZbDC5T4Ye1xCvSYZAi7bGEVnl2ioYkkGgQFKrtr3a_y6BbuCSTx3RadAF0Aip5Ejb7BzluTaIAaaoxKRTLgIzEZGciwfmirYchKLkPUjDX5rmGV7k8ID_drCWwQhCA-Y26I=w1081-h607-s-no?authuser=0)
+
+Localizada à oeste da Floresta Sombria, em um planalto que permite ver quem se aproxima de qualquer direção. Há caveirões em todas as suas ruas muito bem asfaltadas, carregando em seu interior moderadores prontos para descer a porrada e em situações extremas até mesmo banir os infratores de suas várias leis.
+
+## Ruínas da Anarquia
+
+Em construção...
+
+## Nersogrado
+
+![Nersogrado](https://lh3.googleusercontent.com/pw/AIL4fc-tZlT736q_xD0HyUXRycK6Zq_hEz4C5r9pCBXG-z-lW6XglreNzFTPUGCrE1dpxfrpHZLxLtQYXTQ_A_S0iWgjtFTAtIZVAnUsslPprjEl8fItMCquIci0_V3TIocwhWfVlUOgKJBbtgfB-G81l8d0K02PGJkAzcj123lgIHUgyAr506qwDAjnqL47dkkf-cTnN73I7kVXX1HxI8-OQbLDQMVQKc1Ny4qYrtAOdMaBcXJn2I7mgi3sjirWoBlRoepVeh8sJgttqiy0WLp0y2FrxQxwSpBVI875Zc1Mtd5SxfsN565-gtiYeJ7uvVKut0rf5bGLbP1o84yjHLbe4u_feUMkfCNjxYK59w4R2FnUd2u0VgMJ-iIN_Hfn0fDThIxVM9wRCETg-Ei2mCs3fQKp_WJwDh-1E571iodpXH8_edPHQknR5EggYHr82oCUY4b3jVEKGW-7CuQ_VoK31qmXQcgAaw4qmUeWlaEIRSNVC_BiEf_hATanBEy6a67s4WhbUALvll9ehOlF7cVmdhQiS4AWWMzCAzDCs1n90nu6AChfMcQQSTRD5qdRH0gFmGFMNUWLlf3hROZ8DnGwVIYbMJdzAwjL5HJLwy-SmvEU11Bg32cqZ7a2XZ_W6nDes-i_gFMTPZ0b8YDRevi_GHnoFSpTOmjLWMZV8CHNanRcA7xDxNeucELxDlV1lKojZb3sVZtZaVltDB23JVFSuE51hq09buxWY-iEaUaUsZ4ICvGPTq5rpE2-YPWjZ8uo1SErFvfzBYK_8mnSSIooWWOOYmAkpxngdoIaMsAWnv1Qv1THOPN2QINWB3jj3yFmkG8BcYbF7AeMdna98Nu36PsXZl1jh5kJWo8LQOHsXyJSW8BZU9nmFo83At-CCyuWUah_XK0FdsUPvEUJnGZSpvw=w1104-h607-s-no?authuser=0)
+
+A capital da ditadura comunista do Coronelson. Coberta pela neve, é uma cidade extremamente pobre, cujo maior atrativo é um bar onde a vitrola está travada na música “I Am So Glad I'm Finally Returning Back Home”, por Eduard Khil.
+
+## Phophocaland
+
+Em construção...
+
+## Floresta Sombria
+
+Em construção...
+
+## Mossoró, Vila Oculta
+
+Em construção...
+
+## Iscola di Amor
+
+Em construção...
+
+## Academia Max
+
+Em construção...
 
 Essa é a lista atualizada de cenários que pertencem a personagens específicos:
 
-* The Paradise Club (Ryuu)
+## The Paradise Club (Ryuu)
+
+Em construção...
 
 
