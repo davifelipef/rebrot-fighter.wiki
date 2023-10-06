@@ -7,6 +7,9 @@ Em REBROT Fighter, os personagens se dividem, basicamente, em 4 categorias:
 3. Fakes notórios e outros personalidades de alguma forma associadas ao folclore de uma ou mais comunidades.
 4. Convidados, sejam pessoas pertencentes ao círculo de amizades do criador que preencheram o questionário, ou personagens fictícios de outras mídias.
 
+<p align="center"><img src="https://raw.githubusercontent.com/davifelipef/rebrot-fighter/resources/images/Captura%20de%20tela%202023-10-05%20212213.jpg" width="800">
+<p align="center">Tela de seleção do jogo com 9 personagens: Ryuu, Mestre Barba 2, Celiaum, André, Bruna, Livia, Lex, Gil e Jonathan.</p></p>
+
 # Lista de personagens jogáveis (em ordem alfabética)
 
 * Alisson
