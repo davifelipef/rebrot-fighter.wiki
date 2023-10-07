@@ -1,4 +1,4 @@
-Bem-vindo(a) à Wiki do jogo REBROT Fighter, um jogo de luta criado com a engine Mugen e dedicado aos membros das extintas comunidades do orkut: REBROT, REBR E REBR Anarquia.
+Bem-vindo(a) à Wiki do jogo REBROT Fighter, um jogo de luta dream match criado com a engine Mugen e dedicado aos membros das extintas comunidades do orkut: REBROT, REBR E REBR Anarquia, além de convidados.
 
 Aqui você encontrará informações sobre a produção do jogo e suas mecânicas.
 
