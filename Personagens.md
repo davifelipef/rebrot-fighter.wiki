@@ -35,6 +35,7 @@ Em REBROT Fighter, os personagens se dividem, basicamente, em 4 categorias:
 * Raquel
 * Reuel 
 * Ryuu
+* Valfran
 
 
 
