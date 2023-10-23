@@ -22,6 +22,7 @@ Em REBROT Fighter, os personagens se dividem, basicamente, em 4 categorias:
 * Gil
 * Gus
 * Jonathan
+* Jô
 * Kaoru
 * Lazzarin 
 * Lex
@@ -31,6 +32,7 @@ Em REBROT Fighter, os personagens se dividem, basicamente, em 4 categorias:
 * Mestre Barba
 * Mestre Barba 2
 * Misa
+* Raquel
 * Reuel 
 * Ryuu
 
