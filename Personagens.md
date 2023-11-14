@@ -7,7 +7,7 @@ Em REBROT Fighter, os personagens se dividem, basicamente, em 4 categorias:
 3. Fakes notórios e outros personalidades de alguma forma associadas ao folclore de uma ou mais comunidades.
 4. Convidados, sejam pessoas pertencentes ao círculo de amizades do criador que preencheram o questionário, ou personagens fictícios de outras mídias.
 
-<p align="center"><img src="https://raw.githubusercontent.com/davifelipef/rebrot-fighter/resources/images/REBROT%20Fighter%20roster%20as%20of%2028-10-2023.png.jpg" width="800">
+<p align="center"><img src="https://github.com/davifelipef/rebrot-fighter/blob/resources/images/REBROT%20Fighter%20roster%20as%20of%2014-11-2023.png" width="800">
 <p align="center">Tela de seleção do jogo com 24 personagens: Mestre Barba 2, Ryuu, Celiaum, André, Bruna, Livia, Lex, Gil, Jonathan, Alisson, Big Boss, Lucian Max, Lucas, Gus, Mestre Barba, Lazzarin, Kaoru, Reuel, Emanowesker, Jô, Raquel, Misa, Valfran, Dark Weskley e Igor.</p></p>
 
 # Lista de personagens jogáveis (em ordem alfabética)
